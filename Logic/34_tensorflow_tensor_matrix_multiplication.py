@@ -24,5 +24,5 @@ print()
 # Matrix multiplication
 result = tf.matmul(matrix1, matrix2)
 
-print("Matrix Multiplication Result:")
+print("Matrix Multiplication Result is :")
 print(result)
