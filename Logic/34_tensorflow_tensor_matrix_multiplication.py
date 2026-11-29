@@ -1,6 +1,6 @@
 import tensorflow as tf
 
-print("----- Marvellous Matrix Multiplication Example -----")
+print("----- Matrix Multiplication Example -----")
 
 # Create two matrices
 matrix1 = tf.constant([
