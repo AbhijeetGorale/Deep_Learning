@@ -1,6 +1,6 @@
 import tensorflow as tf
 
-print("----- Marvellous Single Neuron Example -----")
+print("----- Single Neuron Example -----")
 
 # Input values
 inputs = tf.constant([1.0, 2.0, 3.0])
