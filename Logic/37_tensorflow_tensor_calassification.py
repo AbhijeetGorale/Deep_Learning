@@ -3,7 +3,7 @@ from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Dense
 import numpy as np
 
-print("----- Binary Classification -----")
+print("----- Binary Tensor Classification -----")
 
 # Simple dataset
 # Inputs: [Study Hours, Attendance]
