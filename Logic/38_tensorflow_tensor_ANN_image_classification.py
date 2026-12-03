@@ -26,7 +26,7 @@ def main():
         plt.imshow(train_images[i])
         plt.colorbar()
         plt.grid(False)
-        plt.title("Marvellous Infosystems : Image")
+        plt.title("---Image---")
         plt.show()
 
     train_images = train_images / 255.0
