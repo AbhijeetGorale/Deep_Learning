@@ -58,7 +58,7 @@ def main():
     print(predictions[0])
 
     print("-------------------------------------------")
-    print("Output of Image predictor after training")
+    print("--Output of Image predictor after training--")
     print("-------------------------------------------")
     for i in range(10):
         print("Expected image - ", class_name[test_labels[i]])
@@ -67,7 +67,7 @@ def main():
 
 if __name__ == "__main__":
 
-    print("Marvellous Infosystems : Python Automation & Machine Learning")
+    print("Marvellous Infosystems :Python Automation & Machine Learning")
     
     print("Fashion Mnist data set")
     print("Image Classification application based on Deep Learning")
