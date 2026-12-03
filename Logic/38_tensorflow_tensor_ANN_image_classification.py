@@ -67,7 +67,7 @@ def main():
 
 if __name__ == "__main__":
 
-    print(" Infosystems :Python Automation & Machine Learning")
+    print(" Python Automation & Machine Learning")
     
     print("Fashion Mnist data set")
     print("Image Classification application based on Deep Learning")
