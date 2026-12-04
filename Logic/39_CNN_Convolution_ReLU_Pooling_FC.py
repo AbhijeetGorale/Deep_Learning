@@ -136,9 +136,9 @@ def Pooling(data):
 # ------------------------------------------------------------
 def Flatten(data):
 
-    Marvellous_Line()
+    Line()
     print("STEP 4 : FLATTEN LAYER")
-    Marvellous_Line()
+    Line()
 
     flat = data.flatten()
 
@@ -153,11 +153,11 @@ def Flatten(data):
 # ------------------------------------------------------------
 # Function : Fully Connected Layer with calculation
 # ------------------------------------------------------------
-def Marvellous_FC(flat_data):
+def FC(flat_data):
 
-    Marvellous_Line()
+    Line()
     print("STEP 5 : FULLY CONNECTED LAYER")
-    Marvellous_Line()
+    Line()
 
     # manual weights
     weights = np.array([1, 1, 1, 1], dtype=float)
@@ -186,7 +186,7 @@ def Marvellous_FC(flat_data):
 # ------------------------------------------------------------
 # Main Function
 # ------------------------------------------------------------
-def Marvellous_CNN():
+def CNN():
 
     print("Choose Input Image")
     print("1 : Vertical Line")
@@ -217,9 +217,9 @@ def Marvellous_CNN():
         ], dtype=float)
         actual = "Horizontal Line"
 
-    Marvellous_Line()
+    Line()
     print("INPUT IMAGE")
-    Marvellous_Line()
+    Line()
     print("\nActual Input =", actual)
     print("\nInput Matrix:")
     print(image)
