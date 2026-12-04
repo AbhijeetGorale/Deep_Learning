@@ -234,47 +234,47 @@ def CNN():
         [-1,  1, -1]
     ], dtype=float)
 
-    Marvellous_Line()
+    Line()
     print("KERNEL")
-    Marvellous_Line()
+    Line()
     print("\nKernel used to detect vertical pattern:")
     print(kernel)
-    Marvellous_Display(kernel, "Vertical Detection Kernel")
+    Display(kernel, "Vertical Detection Kernel")
 
     # --------------------------------------------------------
     # Step 1 : Convolution
     # --------------------------------------------------------
-    conv = Marvellous_Convolution(image, kernel)
-    Marvellous_Display(conv, "Convolution Output")
+    conv = Convlution(image, kernel)
+    Display(conv, "Convolution Output")
 
     # --------------------------------------------------------
     # Step 2 : ReLU
     # --------------------------------------------------------
-    relu = Marvellous_ReLU(conv)
-    Marvellous_Display(relu, "ReLU Output")
+    relu = ReLU(conv)
+    Display(relu, "ReLU Output")
 
     # --------------------------------------------------------
     # Step 3 : Pooling
     # --------------------------------------------------------
-    pool = Marvellous_Pooling(relu)
-    Marvellous_Display(pool, "Pooling Output")
+    pool = Pooling(relu)
+    Display(pool, "Pooling Output")
 
     # --------------------------------------------------------
     # Step 4 : Flatten
     # --------------------------------------------------------
-    flat = Marvellous_Flatten(pool)
+    flat = Flatten(pool)
 
     # --------------------------------------------------------
     # Step 5 : Fully Connected Layer
     # --------------------------------------------------------
-    score = Marvellous_FC(flat)
+    score = FC(flat)
 
     # --------------------------------------------------------
     # Final Prediction
     # --------------------------------------------------------
-    Marvellous_Line()
+    Line()
     print("STEP 6 : FINAL PREDICTION")
-    Marvellous_Line()
+    Line()
 
     print("\nFinal Score =", score)
 
@@ -287,4 +287,4 @@ def CNN():
     print("Actual Input      =", actual)
 
 if __name__ == "__main__" :
-    Marvellous_CNN()
+    CNN()
