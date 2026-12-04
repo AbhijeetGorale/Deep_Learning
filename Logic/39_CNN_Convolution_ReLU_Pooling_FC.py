@@ -37,9 +37,9 @@ def Convolution(image, kernel):
 
     output = np.zeros((output_rows, output_cols))
 
-    Marvellous_Line()
+    Line()
     print("STEP 1 : CONVOLUTION LAYER")
-    Marvellous_Line()
+    Line()
 
     for i in range(output_rows):
         for j in range(output_cols):
