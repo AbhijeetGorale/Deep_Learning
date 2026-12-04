@@ -90,7 +90,7 @@ def ReLU(data):
 # ------------------------------------------------------------
 # Function : Max Pooling with calculations
 # ------------------------------------------------------------
-def Marvellous_Pooling(data):
+def Pooling(data):
 
     rows, cols = data.shape
 
@@ -99,9 +99,9 @@ def Marvellous_Pooling(data):
 
     output = np.zeros((output_rows, output_cols))
 
-    Marvellous_Line()
+    Line()
     print("STEP 3 : MAX POOLING")
-    Marvellous_Line()
+    Line()
 
     r = 0
     for i in range(0, rows, 2):
@@ -134,7 +134,7 @@ def Marvellous_Pooling(data):
 # ------------------------------------------------------------
 # Function : Flatten with output
 # ------------------------------------------------------------
-def Marvellous_Flatten(data):
+def Flatten(data):
 
     Marvellous_Line()
     print("STEP 4 : FLATTEN LAYER")
