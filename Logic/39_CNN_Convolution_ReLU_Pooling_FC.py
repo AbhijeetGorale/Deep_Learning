@@ -70,7 +70,7 @@ def Convolution(image, kernel):
 # ------------------------------------------------------------
 # Function : ReLU with calculations
 # ------------------------------------------------------------
-def Marvellous_ReLU(data):
+def ReLU(data):
 
     Marvellous_Line()
     print("STEP 2 : RELU ACTIVATION")
