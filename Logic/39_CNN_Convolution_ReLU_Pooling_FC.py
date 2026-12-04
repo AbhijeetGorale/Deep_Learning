@@ -27,7 +27,7 @@ def Line():
 # ------------------------------------------------------------
 # Function : Convolution with calculations
 # ------------------------------------------------------------
-def Marvellous_Convolution(image, kernel):
+def Convolution(image, kernel):
 
     rows, cols = image.shape
     krows, kcols = kernel.shape
