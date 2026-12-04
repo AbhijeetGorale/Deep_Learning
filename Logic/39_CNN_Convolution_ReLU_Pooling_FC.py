@@ -72,9 +72,9 @@ def Convolution(image, kernel):
 # ------------------------------------------------------------
 def ReLU(data):
 
-    Marvellous_Line()
+    Line()
     print("STEP 2 : RELU ACTIVATION")
-    Marvellous_Line()
+    Line()
 
     output = np.maximum(0, data)
 
