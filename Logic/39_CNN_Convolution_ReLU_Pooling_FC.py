@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 # ------------------------------------------------------------
 # Function to display matrix graphically
 # ------------------------------------------------------------
-def Marvellous_Display(matrix, title):
+def Display(matrix, title):
     plt.figure(figsize=(4, 4))
     plt.imshow(matrix, cmap='gray', interpolation='nearest')
     plt.title(title)
