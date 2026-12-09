@@ -283,7 +283,7 @@ def Marvellous_ShowPipeline(image, conv, relu, pool):
 # ------------------------------------------------------------
 # Main Function
 # ------------------------------------------------------------
-def Marvellous_CNN_Animated():
+def CNN_Animated():
 
     print("Choose Input Image")
     print("1 : Vertical Line")
@@ -315,7 +315,7 @@ def Marvellous_CNN_Animated():
     print("-" * 60)
     print("\nActual Input =", actual)
     print(image)
-    Marvellous_Display(image, "Input Image")
+    Display(image, "Input Image")
 
     kernel = np.array([
         [-1,  1, -1],
@@ -328,10 +328,10 @@ def Marvellous_CNN_Animated():
     print("-" * 60)
     print("\nKernel for Vertical Line Detection:")
     print(kernel)
-    Marvellous_Display(kernel, "Kernel")
+    Display(kernel, "Kernel")
 
-    conv = Marvellous_Convolution_Animated(image, kernel, delay=1.0)
-    Marvellous_Display(conv, "Final Convolution Output")
+    conv = Convolution_Animated(image, kernel, delay=1.0)
+    Display(conv, "Final Convolution Output")
 
     relu = Marvellous_ReLU(conv)
     Marvellous_Display(relu, "ReLU Output")
