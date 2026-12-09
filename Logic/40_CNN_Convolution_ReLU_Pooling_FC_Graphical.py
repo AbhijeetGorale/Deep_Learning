@@ -230,7 +230,7 @@ def Marvellous_Flatten(data):
 # ------------------------------------------------------------
 # Fully Connected Layer
 # ------------------------------------------------------------
-def Marvellous_FC(flat_data):
+def FC(flat_data):
 
     print("\n" + "-" * 60)
     print("STEP 5 : FULLY CONNECTED LAYER")
@@ -261,7 +261,7 @@ def Marvellous_FC(flat_data):
 # ------------------------------------------------------------
 # Function to show final CNN pipeline summary
 # ------------------------------------------------------------
-def Marvellous_ShowPipeline(image, conv, relu, pool):
+def ShowPipeline(image, conv, relu, pool):
     fig, axes = plt.subplots(1, 4, figsize=(16, 4))
 
     matrices = [image, conv, relu, pool]
@@ -333,14 +333,14 @@ def CNN_Animated():
     conv = Convolution_Animated(image, kernel, delay=1.0)
     Display(conv, "Final Convolution Output")
 
-    relu = Marvellous_ReLU(conv)
-    Marvellous_Display(relu, "ReLU Output")
+    relu = ReLU(conv)
+    Display(relu, "ReLU Output")
 
-    pool = Marvellous_Pooling_Animated(relu, delay=1.0)
-    Marvellous_Display(pool, "Final Pooling Output")
+    pool = Pooling_Animated(relu, delay=1.0)
+    Display(pool, "Final Pooling Output")
 
-    flat = Marvellous_Flatten(pool)
-    score = Marvellous_FC(flat)
+    flat = Flatten(pool)
+    score = FC(flat)
 
     print("\n" + "-" * 60)
     print("STEP 6 : FINAL PREDICTION")
@@ -354,7 +354,7 @@ def CNN_Animated():
     print("\nActual Input     =", actual)
     print("Predicted Output =", prediction)
 
-    Marvellous_ShowPipeline(image, conv, relu, pool)
+    ShowPipeline(image, conv, relu, pool)
 
 if __name__ == "__main__" :
-    Marvellous_CNN_Animated()
+    CNN_Animated()
