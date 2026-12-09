@@ -22,7 +22,7 @@ def Display(matrix, title):
 # ------------------------------------------------------------
 # Function to display highlighted region animation
 # ------------------------------------------------------------
-def Marvellous_ShowConvolutionStep(image, kernel, start_row, start_col, current_output=None, step_title=""):
+def ShowConvolutionStep(image, kernel, start_row, start_col, current_output=None, step_title=""):
     fig, axes = plt.subplots(1, 3, figsize=(14, 4))
 
     # ---------------- Image with highlighted region ----------------
@@ -63,7 +63,7 @@ def Marvellous_ShowConvolutionStep(image, kernel, start_row, start_col, current_
 # ------------------------------------------------------------
 # Function for Convolution with animation
 # ------------------------------------------------------------
-def Marvellous_Convolution_Animated(image, kernel, delay=1.5):
+def Convolution_Animated(image, kernel, delay=1.5):
 
     rows, cols = image.shape
     krows, kcols = kernel.shape
@@ -93,7 +93,7 @@ def Marvellous_Convolution_Animated(image, kernel, delay=1.5):
             print(multiplication)
             print("\nSum =", result)
 
-            Marvellous_ShowConvolutionStep(
+            ShowConvolutionStep(
                 image,
                 kernel,
                 i,
@@ -111,7 +111,7 @@ def Marvellous_Convolution_Animated(image, kernel, delay=1.5):
 # ------------------------------------------------------------
 # ReLU Function
 # ------------------------------------------------------------
-def Marvellous_ReLU(data):
+def ReLU(data):
 
     print("\n" + "-" * 60)
     print("STEP 2 : RELU ACTIVATION")
@@ -130,7 +130,7 @@ def Marvellous_ReLU(data):
 # ------------------------------------------------------------
 # Pooling animation display
 # ------------------------------------------------------------
-def Marvellous_ShowPoolingStep(feature_map, start_row, start_col, current_output=None, step_title=""):
+def ShowPoolingStep(feature_map, start_row, start_col, current_output=None, step_title=""):
     fig, axes = plt.subplots(1, 2, figsize=(10, 4))
 
     axes[0].imshow(feature_map, cmap='gray', interpolation='nearest')
@@ -161,7 +161,7 @@ def Marvellous_ShowPoolingStep(feature_map, start_row, start_col, current_output
 # ------------------------------------------------------------
 # Max Pooling with animation
 # ------------------------------------------------------------
-def Marvellous_Pooling_Animated(data, delay=1.5):
+def Pooling_Animated(data, delay=1.5):
 
     rows, cols = data.shape
     output_rows = rows // 2
@@ -191,7 +191,7 @@ def Marvellous_Pooling_Animated(data, delay=1.5):
             print(block)
             print("\nMaximum Value =", max_value)
 
-            Marvellous_ShowPoolingStep(
+            ShowPoolingStep(
                 data,
                 i,
                 j,
@@ -211,7 +211,7 @@ def Marvellous_Pooling_Animated(data, delay=1.5):
 # ------------------------------------------------------------
 # Flatten Layer
 # ------------------------------------------------------------
-def Marvellous_Flatten(data):
+def Flatten(data):
 
     print("\n" + "-" * 60)
     print("STEP 4 : FLATTEN LAYER")
