@@ -57,7 +57,7 @@ def CNN_Internal_Steps():
     # ========================================================
     Line()
     print("STEP 3 : MAX POOLING (2x2)")
-    Marvellous_Line()
+    Line()
 
     pooling_output = np.zeros((2,2))
 
@@ -99,9 +99,9 @@ def CNN_Internal_Steps():
     # ========================================================
     # STEP 4 : Flatten
     # ========================================================
-    Marvellous_Line()
+    Line()
     print("STEP 4 : FLATTEN")
-    Marvellous_Line()
+    Line()
 
     flatten_output = pooling_output.flatten()
 
@@ -114,9 +114,9 @@ def CNN_Internal_Steps():
     # ========================================================
     # STEP 5 : Fully Connected Layer
     # ========================================================
-    Marvellous_Line()
+    Line()
     print("STEP 5 : FULLY CONNECTED LAYER")
-    Marvellous_Line()
+    Line()
 
     weights = np.array([0.8, 0.5, 0.3, 0.9])
     bias = 1.0
@@ -144,9 +144,9 @@ def CNN_Internal_Steps():
     # ========================================================
     # Final Prediction
     # ========================================================
-    Marvellous_Line()
+    Line()
     print("STEP 6 : FINAL DECISION")
-    Marvellous_Line()
+    Line()
 
     if final_output > 10:
         print("Prediction : Strong Feature Detected")
@@ -154,4 +154,4 @@ def CNN_Internal_Steps():
         print("Prediction : Weak Feature Detected")
 
 if __name__ == "__main__":
-    Marvellous_CNN_Internal_Steps()
+    CNN_Internal_Steps()
