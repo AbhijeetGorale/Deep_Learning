@@ -11,13 +11,13 @@ import numpy as np
 # ------------------------------------------------------------
 # Function to print line
 # ------------------------------------------------------------
-def Marvellous_Line():
+def Line():
     print("\n" + "-" * 60)
 
 # ------------------------------------------------------------
 # MAIN FUNCTION
 # ------------------------------------------------------------
-def Marvellous_CNN_Internal_Steps():
+def CNN_Internal_Steps():
 
     # --------------------------------------------------------
     # Assume this is output from Convolution Layer
@@ -29,17 +29,17 @@ def Marvellous_CNN_Internal_Steps():
         [ 1, 3, 2, 0]
     ], dtype=float)
 
-    Marvellous_Line()
+    Line()
     print("STEP 1 : INPUT FEATURE MAP (After Convolution)")
-    Marvellous_Line()
+    Line()
     print(feature_map)
 
     # ========================================================
     # STEP 2 : ReLU
     # ========================================================
-    Marvellous_Line()
+    Line()
     print("STEP 2 : ReLU ACTIVATION")
-    Marvellous_Line()
+    Line()
 
     print("Rule : ReLU(x) = max(0,x)\n")
 
@@ -55,7 +55,7 @@ def Marvellous_CNN_Internal_Steps():
     # ========================================================
     # STEP 3 : Max Pooling
     # ========================================================
-    Marvellous_Line()
+    Line()
     print("STEP 3 : MAX POOLING (2x2)")
     Marvellous_Line()
 
