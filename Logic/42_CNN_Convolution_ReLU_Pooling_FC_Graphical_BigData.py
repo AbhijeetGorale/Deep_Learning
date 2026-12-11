@@ -4,13 +4,13 @@ import matplotlib.pyplot as plt
 # ------------------------------------------------------------
 # Function to print separator
 # ------------------------------------------------------------
-def Marvellous_Line():
+def Line():
     print("\n" + "-" * 70)
 
 # ------------------------------------------------------------
 # Function to display matrix graphically with values
 # ------------------------------------------------------------
-def Marvellous_Display(matrix, title, cmap='gray'):
+def Display(matrix, title, cmap='gray'):
     plt.figure(figsize=(5, 5))
     plt.imshow(matrix, cmap=cmap, interpolation='nearest')
     plt.title(title)
@@ -27,7 +27,7 @@ def Marvellous_Display(matrix, title, cmap='gray'):
 # ------------------------------------------------------------
 # Function to display region and multiplication side by side
 # ------------------------------------------------------------
-def Marvellous_Display_Region(region, kernel, multiplication, title):
+def Display_Region(region, kernel, multiplication, title):
     fig, axes = plt.subplots(1, 3, figsize=(12, 4))
 
     matrices = [region, kernel, multiplication]
@@ -49,7 +49,7 @@ def Marvellous_Display_Region(region, kernel, multiplication, title):
 # ------------------------------------------------------------
 # Function : Convolution with full detailed calculations
 # ------------------------------------------------------------
-def Marvellous_Convolution(image, kernel):
+def Convolution(image, kernel):
     rows, cols = image.shape
     krows, kcols = kernel.shape
 
@@ -58,9 +58,9 @@ def Marvellous_Convolution(image, kernel):
 
     output = np.zeros((output_rows, output_cols))
 
-    Marvellous_Line()
+    Line()
     print("STEP 1 : CONVOLUTION LAYER")
-    Marvellous_Line()
+    Line()
 
     for i in range(output_rows):
         for j in range(output_cols):
@@ -88,7 +88,7 @@ def Marvellous_Convolution(image, kernel):
 
             print("\nSum =", result)
 
-            Marvellous_Display_Region(
+            Display_Region(
                 region,
                 kernel,
                 multiplication,
@@ -103,10 +103,10 @@ def Marvellous_Convolution(image, kernel):
 # ------------------------------------------------------------
 # Function : ReLU activation
 # ------------------------------------------------------------
-def Marvellous_ReLU(data):
-    Marvellous_Line()
+def ReLU(data):
+    Line()
     print("STEP 2 : RELU ACTIVATION")
-    Marvellous_Line()
+    Line()
 
     output = np.maximum(0, data)
 
@@ -128,7 +128,7 @@ def Marvellous_ReLU(data):
 # ------------------------------------------------------------
 # Function : Max Pooling with graphics
 # ------------------------------------------------------------
-def Marvellous_Pooling(data, pool_size=2, stride=2):
+def Pooling(data, pool_size=2, stride=2):
     rows, cols = data.shape
 
     output_rows = ((rows - pool_size) // stride) + 1
@@ -136,9 +136,9 @@ def Marvellous_Pooling(data, pool_size=2, stride=2):
 
     output = np.zeros((output_rows, output_cols))
 
-    Marvellous_Line()
+    Line()
     print("STEP 3 : MAX POOLING")
-    Marvellous_Line()
+    Line()
 
     out_i = 0
     for i in range(0, rows - pool_size + 1, stride):
@@ -152,7 +152,7 @@ def Marvellous_Pooling(data, pool_size=2, stride=2):
             print(block)
             print("Maximum value selected =", max_value)
 
-            Marvellous_Display(block, f"Pooling Block ({out_i},{out_j}) | Max = {max_value:.1f}")
+            Display(block, f"Pooling Block ({out_i},{out_j}) | Max = {max_value:.1f}")
 
             out_j += 1
         out_i += 1
@@ -165,10 +165,10 @@ def Marvellous_Pooling(data, pool_size=2, stride=2):
 # ------------------------------------------------------------
 # Function : Flatten
 # ------------------------------------------------------------
-def Marvellous_Flatten(data):
-    Marvellous_Line()
+def Flatten(data):
+    Line()
     print("STEP 4 : FLATTEN LAYER")
-    Marvellous_Line()
+    Line()
 
     flat = data.flatten()
 
@@ -194,7 +194,7 @@ def Marvellous_Flatten(data):
 # Output Layer
 # ------------------------------------------------------------
 
-def Marvellous_Display_Neural_Network(flat_data, weights, bias, score, prediction):
+def Display_Neural_Network(flat_data, weights, bias, score, prediction):
 
     import matplotlib.pyplot as plt
     import numpy as np
@@ -283,11 +283,11 @@ def Marvellous_Display_Neural_Network(flat_data, weights, bias, score, predictio
 # ------------------------------------------------------------
 # Function : Fully Connected Layer
 # ------------------------------------------------------------
-def Marvellous_FC(flat_data):
+def FC(flat_data):
 
-    Marvellous_Line()
+    Line()
     print("STEP 5 : FULLY CONNECTED LAYER")
-    Marvellous_Line()
+    Line()
 
     # Dynamic weights
     weights = np.ones(len(flat_data), dtype=float)
@@ -322,7 +322,7 @@ def Marvellous_FC(flat_data):
         prediction = "Horizontal Line"
 
     # Graphical Network Display
-    Marvellous_Display_Neural_Network(
+    Display_Neural_Network(
         flat_data,
         weights,
         bias,
@@ -335,7 +335,7 @@ def Marvellous_FC(flat_data):
 # ------------------------------------------------------------
 # Main
 # ------------------------------------------------------------
-def Marvellous_CNN_Demo():
+def CNN_Demo():
     print("Choose Input Image")
     print("1 : Vertical Line")
     print("2 : Horizontal Line")
@@ -367,13 +367,13 @@ def Marvellous_CNN_Demo():
         ], dtype=float)
         actual = "Horizontal Line"
 
-    Marvellous_Line()
+    Line()
     print("INPUT IMAGE")
-    Marvellous_Line()
+    Line()
     print("\nActual Input =", actual)
     print("\nInput Matrix:")
     print(image)
-    Marvellous_Display(image, "Input Image")
+    Display(image, "Input Image")
 
     # --------------------------------------------------------
     # Kernel for vertical pattern detection
@@ -384,47 +384,47 @@ def Marvellous_CNN_Demo():
         [-1,  1,  1, -1]
     ], dtype=float)
 
-    Marvellous_Line()
+    Line()
     print("KERNEL")
-    Marvellous_Line()
+    Line()
     print("\nKernel used to detect vertical features:")
     print(kernel)
-    Marvellous_Display(kernel, "Vertical Detection Kernel")
+    Display(kernel, "Vertical Detection Kernel")
 
     # --------------------------------------------------------
     # Step 1 : Convolution
     # --------------------------------------------------------
-    conv = Marvellous_Convolution(image, kernel)
-    Marvellous_Display(conv, "Convolution Output")
+    conv = Convolution(image, kernel)
+    Display(conv, "Convolution Output")
 
     # --------------------------------------------------------
     # Step 2 : ReLU
     # --------------------------------------------------------
-    relu = Marvellous_ReLU(conv)
-    Marvellous_Display(relu, "ReLU Output")
+    relu = ReLU(conv)
+    Display(relu, "ReLU Output")
 
     # --------------------------------------------------------
     # Step 3 : Max Pooling
     # --------------------------------------------------------
-    pool = Marvellous_Pooling(relu, pool_size=2, stride=1)
-    Marvellous_Display(pool, "Pooling Output")
+    pool = Pooling(relu, pool_size=2, stride=1)
+    Display(pool, "Pooling Output")
 
     # --------------------------------------------------------
     # Step 4 : Flatten
     # --------------------------------------------------------
-    flat = Marvellous_Flatten(pool)
+    flat = Flatten(pool)
 
     # --------------------------------------------------------
     # Step 5 : Fully Connected Layer
     # --------------------------------------------------------
-    score = Marvellous_FC(flat)
+    score = FC(flat)
 
     # --------------------------------------------------------
     # Step 6 : Final Prediction
     # --------------------------------------------------------
-    Marvellous_Line()
+    Line()
     print("STEP 6 : FINAL PREDICTION")
-    Marvellous_Line()
+    Line()
 
     print("\nFinal Score =", score)
 
@@ -437,4 +437,4 @@ def Marvellous_CNN_Demo():
     print("Actual Input      =", actual)
 
 if __name__ == "__main__" :
-    Marvellous_CNN_Demo()
+    CNN_Demo()
