@@ -1,7 +1,7 @@
 import math
 
 print("\n===================================================")
-print("         FORWARD PROPAGATION DEMO")
+print("         FORWARD PROPAGATION DEMO" )
 print("===================================================\n")
 
 
