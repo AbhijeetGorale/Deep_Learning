@@ -3,7 +3,7 @@ from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import SimpleRNN, Dense
 from tensorflow.keras.utils import to_categorical
 
-def MarvellousCharcterPredictions():
+def CharacterPredictions():
 
     # 1) Prepare toy text dataset
     text = "hellohellohellohello"   # repeating pattern
