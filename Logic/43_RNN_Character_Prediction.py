@@ -52,7 +52,7 @@ def CharacterPredictions():
     print("Input:", test_input, "-> Predicted next char:", predicted_char)
 
 def main():
-    MarvellousCharcterPredictions()
+    CharacterPredictions()
 
 if __name__ == "__main__":
     main()
