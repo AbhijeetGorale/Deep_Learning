@@ -60,7 +60,7 @@ def SentimentAnalysis():
         print(f"Sentence: {s} -> Sentiment:", "Positive" if p>0.5 else "Negative")
 
 def main():
-    MarvellousSentimentAnalysis()
+    SentimentAnalysis()
 
 if __name__ == "__main__":
     main()
