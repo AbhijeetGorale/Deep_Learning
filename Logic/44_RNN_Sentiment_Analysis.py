@@ -8,7 +8,7 @@ from tensorflow.keras.preprocessing.sequence import pad_sequences
 from tensorflow.keras.models import Sequential
 from tensorflow.keras.layers import Embedding, SimpleRNN, Dense
 
-def MarvellousSentimentAnalysis():
+def SentimentAnalysis():
     # 1) Tiny dataset (Positive = 1, Negative = 0)
     sentences = [
         "I love this movie",
