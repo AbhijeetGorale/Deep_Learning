@@ -51,6 +51,7 @@ def SentimentAnalysis():
     model.fit(X, y, epochs=30, verbose=0)
 
     # 6) Test on new examples
+    
     test_sentences = ["I enjoyed this film", "I hated this film"]
     test_seq = tokenizer.texts_to_sequences(test_sentences)
     test_seq = pad_sequences(test_seq, maxlen=maxlen)
