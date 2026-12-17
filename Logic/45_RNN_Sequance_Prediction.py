@@ -54,6 +54,7 @@ def predict_next(seq):
     return pred_norm * max_val  # de-normalize back
 
 # 9) Demo predictions
+
 tests = [
     [95, 96, 97, 98, 99],      # expect ~100
     [7, 8, 9, 10, 11],         # expect ~12
