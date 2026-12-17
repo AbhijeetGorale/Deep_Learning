@@ -21,6 +21,7 @@ def SentimentAnalysis():
         "What a bad experience",
         "I really disliked it",
         "Absolutely horrible acting"
+        "Movie was very exciting"
     ]
     print("Input dataset : ")
     print(sentences)
