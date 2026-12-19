@@ -17,7 +17,7 @@ from sklearn.metrics import confusion_matrix, classification_report
 # ------------------------------------------------------------
 
 print("=" * 70)
-print("        Marvellous Infosystems")
+print("Convollutional Neural Network (CNN) for Industrial Surface Crack Detection")
 print("        Industrial Surface Crack Detection using CNN")
 print("=" * 70)
 
@@ -209,7 +209,7 @@ for i in range(6):
 
     plt.axis("off")
 
-plt.suptitle("Marvellous CNN Sample Training Images")
+plt.suptitle("CNN Sample Training Images")
 plt.show()
 
 
