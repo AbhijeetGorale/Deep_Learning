@@ -419,3 +419,10 @@ if len(test_images) > 0:
     predict_single_image(os.path.join(sample_test_image, test_images[0]))
 else:
     print("No test image found for single image prediction.")
+
+
+# TO test The model with your own image, you can use the following code:
+# sample_test_image = "path_to_your_image.jpg"  
+# You can replace "path_to_your_image.jpg" with the actual path of your image file to test the model.
+# You can also download the dataset from the following link:
+# Link : https://data.mendeley.com/datasets/5y9wdsg2zt/2
