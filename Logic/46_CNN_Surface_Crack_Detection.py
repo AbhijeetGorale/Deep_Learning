@@ -307,7 +307,7 @@ plt.plot(history.history["accuracy"], label="Training Accuracy")
 plt.plot(history.history["val_accuracy"], label="Validation Accuracy")
 plt.xlabel("Epochs")
 plt.ylabel("Accuracy")
-plt.title("Marvellous CNN Training vs Validation Accuracy")
+plt.title(" CNN Training vs Validation Accuracy")
 plt.legend()
 plt.show()
 
@@ -321,7 +321,7 @@ plt.plot(history.history["loss"], label="Training Loss")
 plt.plot(history.history["val_loss"], label="Validation Loss")
 plt.xlabel("Epochs")
 plt.ylabel("Loss")
-plt.title("Marvellous CNN Training vs Validation Loss")
+plt.title("CNN Training vs Validation Loss")
 plt.legend()
 plt.show()
 
@@ -364,7 +364,7 @@ print(classification_report(
 # Step 16: Save Final Model
 # ------------------------------------------------------------
 
-model.save("Final_Marvellous_Crack_Detection_Model.keras")
+model.save("Final_Crack_Detection_Model.keras")
 
 print("Final model saved successfully.")
 
