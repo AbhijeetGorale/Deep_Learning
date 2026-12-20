@@ -1,4 +1,4 @@
-# Marvellous MSE Loss Demonstration
+# MSE Loss Demonstration
 
 def MSE(y_true, y_pred):
     n = len(y_true)
