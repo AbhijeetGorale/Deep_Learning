@@ -19,9 +19,9 @@ from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 import joblib
 
-#########################################
-# File Paths
-#########################################
+##########################################
+# File Paths 
+##########################################
 INPUT_PATH = "breast-cancer-wisconsin.data"
 OUTPUT_PATH = "breast-cancer-wisconsin.csv"
 MODEL_PATH = "bc_rf_pipeline.joblib"
