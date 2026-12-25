@@ -56,7 +56,7 @@ def Display_Table(title, dataframe, rows=10):
 # Step 1 : Load Dataset
 # ------------------------------------------------------------
 
-Header("MARVELLOUS INFOSYSTEMS - RELIANCE STOCK FORECASTING USING LSTM")
+Header("RELIANCE STOCK FORECASTING USING LSTM")
 
 DATASET_PATH = "reliance_stock_sample.csv"
 
