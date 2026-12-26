@@ -13,7 +13,6 @@ sentences = [
 labels = [1, 0, 0]
 
 print("=" * 60)
-print("        Marvellous Infosystems")
 print("   RNN Applications - Program 1")
 print("=" * 60)
 
