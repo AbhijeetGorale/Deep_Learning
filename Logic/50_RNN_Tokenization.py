@@ -9,7 +9,6 @@ sentence = "food was not good"
 words = sentence.split()
 
 print("=" * 60)
-print("        Marvellous Infosystems")
 print("   RNN Applications - Program 2")
 print("=" * 60)
 
