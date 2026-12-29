@@ -13,8 +13,7 @@ sentences = [
 vocabulary = []
 
 print("=" * 60)
-print("        Marvellous Infosystems")
-print("   RNN Applications - Program 3")
+print("RNN Applications - Program 3")
 print("=" * 60)
 
 print("Target of this Program:")
