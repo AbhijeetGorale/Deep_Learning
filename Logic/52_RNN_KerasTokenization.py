@@ -18,8 +18,7 @@ tokenizer.fit_on_texts(sentences)
 word_index = tokenizer.word_index
 
 print("=" * 60)
-print("        Marvellous Infosystems")
-print("   RNN Applications - Program 4")
+print("RNN Applications - Program 4")
 print("=" * 60)
 
 print("Target of this Program:")
