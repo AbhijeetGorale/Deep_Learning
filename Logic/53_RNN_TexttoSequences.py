@@ -18,7 +18,6 @@ tokenizer.fit_on_texts(sentences)
 sequences = tokenizer.texts_to_sequences(sentences)
 
 print("=" * 60)
-print("        Marvellous Infosystems")
 print("   RNN Applications - Program 5")
 print("=" * 60)
 
